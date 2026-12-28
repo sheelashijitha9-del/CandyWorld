@@ -31,7 +31,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip -q CandyWorldAndroid_phone_build.zip -d project
+        run: unzip -q CandyWorldAndroid_phone_build_fixed.zip -d project
 
       - name: Build APK
         run: |
